@@ -200,6 +200,7 @@ const CellActionDpcr = ({
               <option value="Afar">Afar</option>
               <option value="Français">Français</option>
               <option value="Amharic">Amharic</option>
+              <option value="Arabe">Arabe</option>
             </select>
           </div>
 
@@ -352,7 +353,15 @@ export const columnDPCR = (onUpdated) => [
       row.original.langue || <span className="text-gray-400">—</span>,
   },
   { accessorKey: "request_type", header: "Type de requête" },
-  { accessorKey: "description", header: "Description" },
+  {
+    accessorKey: "description",
+    header: "Description",
+    cell: ({ row }) => (
+      <div className="min-w-[300px] max-w-[450px] whitespace-pre-wrap">
+        {row.original.description}
+      </div>
+    ),
+  },
   { accessorKey: "region", header: "Région" },
   { accessorKey: "city", header: "Ville" },
   { accessorKey: "road_name", header: "Route" },

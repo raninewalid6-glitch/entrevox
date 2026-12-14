@@ -344,7 +344,7 @@ export default function FormDPCR() {
                         </SelectTrigger>
                       </FormControl>
                       <SelectContent className="bg-white border border-slate-200 shadow-lg">
-                        {["Somali", "Afar", "Français", "Amharic"].map((l) => (
+                        {["Somali", "Afar", "Français", "Amharic", "Arabe"].map((l) => (
                           <SelectItem
                             key={l}
                             value={l}
